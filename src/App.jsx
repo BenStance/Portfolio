@@ -68,9 +68,9 @@ import {
   SiFirebase
 } from 'react-icons/si';
 import matt from './assets/BenedictImage.png';
-import resume from './assets/Mathias_Macheyeki\'s_Resume.pdf';
+import resume from './assets/Benedict_Nsale_CV.pdf';
 
-const MathiasPortfolio = () => {
+const BenedictPortfolio = () => {
   const [currentSection, setCurrentSection] = useState('hero');
   const [isDarkMode, setIsDarkMode] = useState(true);
   const [isScrolled, setIsScrolled] = useState(false);
@@ -194,7 +194,7 @@ const MathiasPortfolio = () => {
   const downloadCV = () => {
     const link = document.createElement('a');
     link.href = resume;
-    link.download = 'Mathias_Macheyeki_Resume.pdf';
+    link.download = 'Benedict_Nsale_CV.pdf';
     document.body.appendChild(link);
     link.click();
     document.body.removeChild(link);
@@ -1560,4 +1560,4 @@ const MathiasPortfolio = () => {
   );
 };
 
-export default MathiasPortfolio;
+export default BenedictPortfolio;
